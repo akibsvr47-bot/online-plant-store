@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Blooming Oasis - Monstera Deliciosa</title>
+  
+  <!-- Bootstrap 5 CSS Framework -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  
+  <!-- External Stylesheet -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Navigation Bar -->
+  <header>
+    <nav class="navbar navbar-expand-lg custom-nav">
+      <div class="container-fluid">
+        <a class="navbar-brand text-white fw-bold ms-3 d-flex align-items-center gap-2" href="index.html">
+          <img src="media/leaf.jpg" alt="Blooming Oasis Logo" class="navbar-logo">
+          <span>Blooming Oasis</span>
+        </a>
+        <button class="navbar-toggler text-white" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav mx-auto gap-lg-3 text-center">
+            <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+            <li class="nav-item"><a class="nav-link active fw-bold" href="product.html">Product</a></li>
+            <li class="nav-item"><a class="nav-link" href="about.html">About Us</a></li>
+            <li class="nav-item"><a class="nav-link" href="contact.html">Contact Us</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main class="container my-5">
+
+    <!-- Product Title Header -->
+    <div class="border-bottom pb-3 mb-4">
+      <span class="badge bg-success-subtle text-success border border-success px-3 py-2 rounded-pill mb-2">
+        🪴 Indoor Tropical Plant
+      </span>
+      <h1 class="display-5 fw-bold text-success">Monstera Deliciosa</h1>
+      <p class="text-muted mb-0">Swiss Cheese Plant — Iconic split leaves and easy-care nature.</p>
+    </div>
+
+    <div class="row g-4">
+
+      <!-- SECTION 1: PRODUCT IMAGE & ADD TO CART -->
+      <section class="col-lg-6">
+        <div class="card border-0 shadow-sm p-4 h-100 d-flex flex-column justify-content-between">
+          
+          <!-- Main Product Image -->
+          <div class="mb-4 overflow-hidden rounded">
+            <img 
+              src="https://images.unsplash.com/photo-1614594975525-e45190c55d0b?auto=format&fit=crop&w=1000&q=80" 
+              alt="Monstera Deliciosa Plant in Pot" 
+              class="img-fluid w-100 object-fit-cover rounded shadow-sm"
+              style="max-height: 380px;"
+            >
+          </div>
+
+          <!-- Specifications & Care Overview -->
+          <h3 class="h5 fw-bold mb-3">Product Specifications</h3>
+          <ul class="list-group list-group-flush mb-4 small">
+            <li class="list-group-item d-flex justify-content-between align-items-center px-0">
+              <span><strong>📏 Size Options:</strong></span>
+              <span class="text-muted">Small (6"), Medium (8"), Large (10")</span>
+            </li>
+            <li class="list-group-item d-flex justify-content-between align-items-center px-0">
+              <span><strong>☀️ Light Requirements:</strong></span>
+              <span class="text-muted">Bright, indirect light</span>
+            </li>
+            <li class="list-group-item d-flex justify-content-between align-items-center px-0">
+              <span><strong>💧 Water Requirements:</strong></span>
+              <span class="text-muted">Every 1–2 weeks (allow soil to dry)</span>
+            </li>
+            <li class="list-group-item d-flex justify-content-between align-items-center px-0">
+              <span><strong>🐾 Toxicity:</strong></span>
+              <span class="badge bg-danger-subtle text-danger border border-danger">Toxic to pets</span>
+            </li>
+          </ul>
+
+          <!-- Add to Cart Form -->
+          <div class="bg-light p-3 rounded-3 border mt-auto">
+            <h5 class="fw-bold mb-3">Customize &amp; Purchase</h5>
+            
+            <div class="mb-3">
+              <label for="plantSize" class="form-label small fw-semibold">Select Size:</label>
+              <select id="plantSize" class="form-select">
+                <option value="35">Small (6") - $35.00</option>
+                <option value="45" selected>Medium (8") - $45.00</option>
+                <option value="60">Large (10") - $60.00</option>
+              </select>
+            </div>
+
+            <div class="form-check my-2">
+              <input class="form-check-input" type="checkbox" id="potAddon" value="15">
+              <label class="form-check-label small" for="potAddon">Add Ceramic Plant Pot (+$15.00)</label>
+            </div>
+            
+            <div class="form-check mb-3">
+              <input class="form-check-input" type="checkbox" id="standAddon" value="20">
+              <label class="form-check-label small" for="standAddon">Add Wooden Plant Stand (+$20.00)</label>
+            </div>
+
+            <button type="button" class="btn btn-success btn-lg w-100 fw-bold shadow-sm">
+              Add to Cart 🛒
+            </button>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- SECTION 2: VIDEO DEMONSTRATION & PLANT TIPS -->
+      <section class="col-lg-6">
+        <div class="card border-0 shadow-sm p-4 h-100 d-flex flex-column justify-content-between">
+          
+          <!-- Video Showcase -->
+          <div>
+            <h3 class="h5 fw-bold mb-3">📹 Growth Stages &amp; Care Routine</h3>
+            <div class="ratio ratio-16x9 rounded overflow-hidden shadow-sm mb-3">
+              <iframe 
+                src="https://www.youtube.com/embed/PhDuTe-_d84?si=_psRURrhhXb70CEh" 
+                title="Monstera Care Video Routine" 
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+                allowfullscreen>
+              </iframe>
+            </div>
+            <p class="small text-muted mb-4">
+              Watch our step-by-step video guide covering potting techniques, sunlight placement, and misting routines to keep your plant thriving.
+            </p>
+          </div>
+
+          <!-- Plant Parent Community Tips -->
+          <div class="border-top pt-3">
+            <h5 class="fw-bold mb-3">🌱 Care Tips &amp; Reviews</h5>
+            
+            <div class="vstack gap-2 mb-3">
+              <div class="p-3 bg-light rounded border-start border-4 border-success">
+                <strong class="d-block small text-dark">Sarah M.</strong>
+                <p class="mb-0 small text-muted"><em>"Misting the leaves twice a week helped huge split-leaves grow in during spring!"</em></p>
+              </div>
+
+              <div class="p-3 bg-light rounded border-start border-4 border-success">
+                <strong class="d-block small text-dark">David K.</strong>
+                <p class="mb-0 small text-muted"><em>"Keep it away from direct afternoon sun to avoid scorching the foliage."</em></p>
+              </div>
+            </div>
+
+            <!-- Submit Tip Input Form -->
+            <form id="tipForm" class="row g-2">
+              <div class="col-6">
+                <input type="text" class="form-control form-control-sm" placeholder="Your Name" required>
+              </div>
+              <div class="col-6">
+                <input type="file" class="form-control form-control-sm" accept="image/*">
+              </div>
+              <div class="col-12">
+                <textarea class="form-control form-control-sm" rows="2" placeholder="Write your care tip..." required></textarea>
+              </div>
+              <div class="col-12">
+                <button type="submit" class="btn btn-sm btn-outline-success w-100">Submit Care Tip</button>
+              </div>
+            </form>
+
+          </div>
+
+        </div>
+      </section>
+
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="row g-4">
+        
+        <!-- Column 1: About Brand -->
+        <div class="col-md-4">
+          <h5 class="d-flex align-items-center gap-2">
+            <img src="media/leaf.jpg" alt="Blooming Oasis Logo" class="footer-logo">
+            <span>Blooming Oasis</span>
+          </h5>
+          <p class="small text-light">
+            Bringing natural beauty and vibrant indoor plants right to your doorstep. Cultivated with care and sustainability in mind.
+          </p>
+        </div>
+
+        <!-- Column 2: Quick Links -->
+        <div class="col-md-3">
+          <h5>Quick Links</h5>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="product.html">Monstera Deliciosa</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+          </ul>
+        </div>
+
+        <!-- Column 3: Contact & Socials -->
+        <div class="col-md-5">
+          <h5>Connect With Us</h5>
+          <p class="small mb-2">Email: support@bloomingoasis.com</p>
+          <p class="small mb-3">Live Chat: Available on Contact Page</p>
+          <div>
+            <a href="https://www.instagram.com" target="_blank" class="me-3">Instagram</a>
+            <a href="https://www.youtube.com" target="_blank" class="me-3">YouTube</a>
+            <a href="https://www.facebook.com" target="_blank">Facebook</a>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Bottom Bar -->
+      <div class="row">
+        <div class="col text-center footer-bottom">
+          <p class="mb-0">&copy; <span id="copyright-year"></span> Blooming Oasis. All rights reserved.</p>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Bootstrap 5 JS Bundle -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  
+  <!-- External JavaScript -->
+  <script src="js/main.js"></script>
+</body>
+</html>
